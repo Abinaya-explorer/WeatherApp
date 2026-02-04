@@ -1,0 +1,77 @@
+/* Background Animation */
+body {
+  background: linear-gradient(-45deg, #4facfe, #00f2fe, #43e97b, #38f9d7);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Weather Card */
+.weather-card {
+  width: 320px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  color: #fff;
+  animation: float 3s ease-in-out infinite;
+  transition: transform 0.4s;
+}
+
+.weather-card:hover {
+  transform: scale(1.05);
+}
+
+/* Floating animation */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.city-name {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.date {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.weather-icon i {
+  font-size: 60px;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.temperature {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.condition {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.label {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.value {
+  font-size: 18px;
+  font-weight: 600;
+}
